@@ -1,0 +1,19 @@
+# WorkBuddy 内部数据，不属于研究交付物
+.workbuddy/
+
+# 日志与临时文件
+*.log
+*.log.bak
+results/watch.err.log
+
+# 预跑诊断产物（用部分数据生成，不能与正式结果混淆）
+results/analysis.preliminary.json
+figs/*.preliminary.png
+
+# 填稿前的稿件备份
+manuscript/main.md.bak_before_fill
+
+# 内部清单与路径说明，含本机 PID 与状态，不进公开仓库
+SUBMISSION_CHECKLIST.md
+REPO_LAYOUT.md
+memory/

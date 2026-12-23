@@ -1,0 +1,45 @@
+{
+  "D": 3,
+  "reference_eta_c": 0.341889,
+  "n_samples_per_point": 200,
+  "fits": {
+    "8": [
+      0.3457132253806992,
+      0.022287442700305592,
+      0.9999999999999999
+    ],
+    "12": [
+      0.34469868979549234,
+      0.011409608093713148,
+      0.9999999999999999
+    ],
+    "16": [
+      0.3442956535650552,
+      0.009548694394533536,
+      0.9999999999999984
+    ]
+  },
+  "crossings": [
+    {
+      "L_pair": [
+        8,
+        12
+      ],
+      "eta_star": 0.3436345576549539
+    },
+    {
+      "L_pair": [
+        12,
+        16
+      ],
+      "eta_star": 0.3422275996858957
+    }
+  ],
+  "eta_c_crossing_mean": 0.3429310786704248,
+  "bootstrap_sigma": 0.002340790468877805,
+  "bootstrap_B": 500,
+  "deviation": 0.0010420786704248286,
+  "deviation_sigma": 0.4451823793200978,
+  "reproduced_within_2sigma": true,
+  "note": "d=3 serves as code validation only; no high-precision extrapolation is claimed."
+}

@@ -1,0 +1,577 @@
+{
+  "version": "6.9.0",
+  "profile": "general",
+  "offline": false,
+  "bluf": {
+    "verdict": "全部 verified（8 条）——可进入投稿/正文流程",
+    "key_numbers": "CiteScore 100/100 (A), verified 8/8, invalid 0, 复核 0 条（其中撤稿 0 条）",
+    "blocker": "无",
+    "next_action": "可直接 --export bibtex 导出参考文献",
+    "cite_holmes_version": "6.9.0",
+    "score": 100,
+    "grade": "A",
+    "counts": {
+      "verified": 8,
+      "partial": 0,
+      "unreachable": 0,
+      "unverified": 0,
+      "invalid": 0
+    }
+  },
+  "bluf_yaml": "---\nverdict: 全部 verified（8 条）——可进入投稿/正文流程\nkey_numbers: CiteScore 100/100 (A), verified 8/8, invalid 0, 复核 0 条（其中撤稿 0 条）\nblocker: 无\nnext_action: 可直接 --export bibtex 导出参考文献\ncite_holmes_version: 6.9.0\n---",
+  "scorecard": {
+    "score": 100,
+    "grade": "A",
+    "total": 8,
+    "counts": {
+      "verified": 8,
+      "partial": 0,
+      "unreachable": 0,
+      "unverified": 0,
+      "invalid": 0
+    },
+    "weights": {
+      "verified": 10,
+      "partial": 4,
+      "unreachable": 0,
+      "unverified": -2,
+      "invalid": -8
+    }
+  },
+  "results": [
+    {
+      "index": 1,
+      "title": "Effect of dimensionality on the continuum percolation of overlapping hyperspheres and hypercubes. II. Simulation results and analyses",
+      "url": "https://doi.org/10.1063/1.4742750",
+      "doi": "10.1063/1.4742750",
+      "pmid": "",
+      "arxiv": "",
+      "source": "The Journal of Chemical Physics",
+      "year": "2012",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 403,
+      "note": "DOI 元数据核验一致（相似度 1.00）；该文存在更正/勘误通告（Crossref/Retraction Watch（2014-10-16），通告 10.1063/1.4898557）——仅提示引用时留意勘误内容，不影响有效性判定；HTTP 403（站点拒绝或页面不存在）；着陆页反爬（HTTP 403），但 DOI 注册元数据核验一致——存在性已确认",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Effect of dimensionality on the continuum percolation of overlapping hyperspheres and hypercubes. II. Simulation results and analyses",
+            "authors": [
+              "TORQUATO S",
+              "JIAO Y"
+            ],
+            "container": "The Journal of Chemical Physics",
+            "year": 2012,
+            "volume": "137",
+            "issue": "7",
+            "page": ""
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "correction",
+          "notice_doi": "10.1063/1.4898557",
+          "when": "2014-10-16",
+          "source": "crossref",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": false,
+          "status": 403
+        }
+      },
+      "semantic_audit": null,
+      "completeness": {
+        "score": 90,
+        "missing": [
+          "page"
+        ],
+        "suggestion": "注册库未登记：页码——可对照原文补全后再导出（导出策略仍为宁缺毋错）"
+      },
+      "error_codes": []
+    },
+    {
+      "index": 2,
+      "title": "Effect of dimensionality on the continuum percolation of overlapping hyperspheres and hypercubes. I. Theory",
+      "url": "https://doi.org/10.1063/1.3679861",
+      "doi": "10.1063/1.3679861",
+      "pmid": "",
+      "arxiv": "",
+      "source": "The Journal of Chemical Physics",
+      "year": "2012",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 403,
+      "note": "DOI 元数据核验一致（相似度 0.95）；HTTP 403（站点拒绝或页面不存在）；着陆页反爬（HTTP 403），但 DOI 注册元数据核验一致——存在性已确认",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Effect of dimensionality on the continuum percolation of overlapping hyperspheres and hypercubes",
+            "authors": [
+              "TORQUATO S"
+            ],
+            "container": "The Journal of Chemical Physics",
+            "year": 2012,
+            "volume": "136",
+            "issue": "5",
+            "page": ""
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": false,
+          "status": 403
+        }
+      },
+      "semantic_audit": null,
+      "completeness": {
+        "score": 90,
+        "missing": [
+          "page"
+        ],
+        "suggestion": "注册库未登记：页码——可对照原文补全后再导出（导出策略仍为宁缺毋错）"
+      },
+      "error_codes": []
+    },
+    {
+      "index": 3,
+      "title": "Erratum: ``Effect of dimensionality on the continuum percolation of overlapping hyperspheres and hypercubes. II. Simulation results and analyses'' [J. Chem. Phys. 137, 074106 (2012)]",
+      "url": "https://doi.org/10.1063/1.4898557",
+      "doi": "10.1063/1.4898557",
+      "pmid": "",
+      "arxiv": "",
+      "source": "The Journal of Chemical Physics",
+      "year": "2014",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 403,
+      "note": "DOI 元数据核验一致（相似度 0.98）；HTTP 403（站点拒绝或页面不存在）；着陆页反爬（HTTP 403），但 DOI 注册元数据核验一致——存在性已确认",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Erratum: “Effect of dimensionality on the continuum percolation of overlapping hyperspheres and hypercubes. II. Simulation results and analyses” [J. Chem. Phys. 137, 074106 (2012)]",
+            "authors": [
+              "TORQUATO S",
+              "JIAO Y"
+            ],
+            "container": "The Journal of Chemical Physics",
+            "year": 2014,
+            "volume": "141",
+            "issue": "15",
+            "page": ""
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": false,
+          "status": 403
+        }
+      },
+      "semantic_audit": null,
+      "completeness": {
+        "score": 90,
+        "missing": [
+          "page"
+        ],
+        "suggestion": "注册库未登记：页码——可对照原文补全后再导出（导出策略仍为宁缺毋错）"
+      },
+      "error_codes": []
+    },
+    {
+      "index": 4,
+      "title": "Precise determination of the critical percolation threshold for the three-dimensional Swiss cheese model using a growth algorithm",
+      "url": "https://doi.org/10.1063/1.1338506",
+      "doi": "10.1063/1.1338506",
+      "pmid": "",
+      "arxiv": "",
+      "source": "The Journal of Chemical Physics",
+      "year": "2001",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 403,
+      "note": "DOI 元数据核验一致（相似度 0.99）；HTTP 403（站点拒绝或页面不存在）；着陆页反爬（HTTP 403），但 DOI 注册元数据核验一致——存在性已确认",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Precise determination of the critical percolation threshold for the three-dimensional “Swiss cheese” model using a growth algorithm",
+            "authors": [
+              "LORENZ C D",
+              "ZIFF R M"
+            ],
+            "container": "The Journal of Chemical Physics",
+            "year": 2001,
+            "volume": "114",
+            "issue": "8",
+            "page": "3659-3661"
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": false,
+          "status": 403
+        }
+      },
+      "semantic_audit": null,
+      "completeness": {
+        "score": 100,
+        "missing": [],
+        "suggestion": ""
+      },
+      "error_codes": []
+    },
+    {
+      "index": 5,
+      "title": "Percolation of hyperspheres in dimensions 3 to 5: from discrete to continuous",
+      "url": "https://doi.org/10.1088/1742-5468/ac6519",
+      "doi": "10.1088/1742-5468/ac6519",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Journal of Statistical Mechanics: Theory and Experiment",
+      "year": "2022",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 200,
+      "note": "DOI 元数据核验一致（相似度 1.00）；HEAD 200；学界评价：被引 9 次（语境覆盖率 56%）；后续文献如是以引用：《Random site percolation with complex neighborhoods in five dimension》",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Percolation of hyperspheres in dimensions 3 to 5: from discrete to continuous",
+            "authors": [
+              "BRZESKI P",
+              "KONDRAT G"
+            ],
+            "container": "Journal of Statistical Mechanics: Theory and Experiment",
+            "year": 2022,
+            "volume": "2022",
+            "issue": "5",
+            "page": "053202"
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": true,
+          "status": 200
+        },
+        "citation_contexts": {
+          "ran": true,
+          "cited_by": 9
+        }
+      },
+      "semantic_audit": null,
+      "citation_contexts": {
+        "cited_by": 9,
+        "samples": [
+          {
+            "context": "5720(43) [66].",
+            "intents": [],
+            "influential": false,
+            "citing_title": "Random site percolation with complex neighborhoods in five dimension"
+          },
+          {
+            "context": "8762 49 (for three-dimensional lattices), and F is a scaling function.",
+            "intents": [],
+            "influential": false,
+            "citing_title": "Confirming universality of the fractal dimension of incipient percolation cluste"
+          },
+          {
+            "context": "A similar study for hyperspheres was carried out in [22].",
+            "intents": [],
+            "influential": false,
+            "citing_title": "Percolation in semicontinuum geometries"
+          }
+        ],
+        "coverage": 0.56
+      },
+      "completeness": {
+        "score": 100,
+        "missing": [],
+        "suggestion": ""
+      },
+      "error_codes": []
+    },
+    {
+      "index": 6,
+      "title": "Series expansion of the percolation threshold on hypercubic lattices",
+      "url": "https://doi.org/10.1088/1751-8121/aae65c",
+      "doi": "10.1088/1751-8121/aae65c",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Journal of Physics A: Mathematical and Theoretical",
+      "year": "2018",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 200,
+      "note": "DOI 元数据核验一致（相似度 1.00）；HEAD 200；学界评价：被引 12 次（语境覆盖率 67%）；后续文献如是以引用：《Improving convergence of generalised Rosenbluth sampling for branched polymer mo》",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Series expansion of the percolation threshold on hypercubic lattices",
+            "authors": [
+              "MERTENS S",
+              "MOORE C"
+            ],
+            "container": "Journal of Physics A: Mathematical and Theoretical",
+            "year": 2018,
+            "volume": "51",
+            "issue": "47",
+            "page": "475001"
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": true,
+          "status": 200
+        },
+        "citation_contexts": {
+          "ran": true,
+          "cited_by": 12
+        }
+      },
+      "semantic_audit": null,
+      "citation_contexts": {
+        "cited_by": 12,
+        "samples": [
+          {
+            "context": "We show the results for both GARM and Pruned-Enriched GARM on each plot, along with a guide for the eye at the current best known value of the growth constant for each model [21, 22, 23].",
+            "intents": [
+              "methodology"
+            ],
+            "influential": false,
+            "citing_title": "Improving convergence of generalised Rosenbluth sampling for branched polymer mo"
+          },
+          {
+            "context": "We note that the high-d asymptotic series [69] for bond thresholds predicts p c = 0 .",
+            "intents": [],
+            "influential": false,
+            "citing_title": "Extended-range site and bond percolation in five dimensions"
+          },
+          {
+            "context": "[13] Stephan Mertens and Cristopher Moore.",
+            "intents": [],
+            "influential": false,
+            "citing_title": "Bond percolation between k separated points on a square lattice."
+          }
+        ],
+        "coverage": 0.67
+      },
+      "completeness": {
+        "score": 100,
+        "missing": [],
+        "suggestion": ""
+      },
+      "error_codes": []
+    },
+    {
+      "index": 7,
+      "title": "Precise determination of the critical threshold and exponents in a three-dimensional continuum percolation model",
+      "url": "https://doi.org/10.1088/0305-4470/30/16/005",
+      "doi": "10.1088/0305-4470/30/16/005",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Journal of Physics A: Mathematical and General",
+      "year": "1997",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 200,
+      "note": "DOI 元数据核验一致（相似度 1.00）；HEAD 200；学界评价：被引 ≥30 次（语境覆盖率 37%）；后续文献如是以引用：《Hubble, bubble, toil and trouble: Uncertainties in the nanohertz signal of a cla》",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Precise determination of the critical threshold and exponents in a three-dimensional continuum percolation model",
+            "authors": [
+              "RINTOUL M D",
+              "TORQUATO S"
+            ],
+            "container": "Journal of Physics A: Mathematical and General",
+            "year": 1997,
+            "volume": "30",
+            "issue": "16",
+            "page": "L585-L592"
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": true,
+          "status": 200
+        },
+        "citation_contexts": {
+          "ran": true,
+          "cited_by": 30
+        }
+      },
+      "semantic_audit": null,
+      "citation_contexts": {
+        "cited_by": 30,
+        "samples": [
+          {
+            "context": "29 [114], at the percolation temperature T p , and completes once P t reaches 0 .",
+            "intents": [],
+            "influential": false,
+            "citing_title": "Hubble, bubble, toil and trouble: Uncertainties in the nanohertz signal of a cla"
+          },
+          {
+            "context": "The particle fraction of W = 0.8 corresponds to a volume fraction of approximately 80%, far exceeding the packing limit of rigid monodisperse spheres 34-36 .",
+            "intents": [],
+            "influential": true,
+            "citing_title": "Flaw-tolerant recycling of waste tires into high-performance rubber"
+          },
+          {
+            "context": "One of the goals of the current study is to assess the implications of this transition for thermoelectric properties of the composite.",
+            "intents": [],
+            "influential": false,
+            "citing_title": "Thermoelectric properties of metal–semiconductor percolation composites"
+          }
+        ],
+        "coverage": 0.37
+      },
+      "completeness": {
+        "score": 100,
+        "missing": [],
+        "suggestion": ""
+      },
+      "error_codes": []
+    },
+    {
+      "index": 8,
+      "title": "Precise determination of the void percolation threshold for two distributions of overlapping spheres",
+      "url": "https://doi.org/10.1103/PhysRevE.62.68",
+      "doi": "10.1103/PhysRevE.62.68",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Physical Review E",
+      "year": "2000",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 403,
+      "note": "DOI 元数据核验一致（相似度 1.00）；HTTP 403（站点拒绝或页面不存在）；着陆页反爬（HTTP 403），但 DOI 注册元数据核验一致——存在性已确认",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Precise determination of the void percolation threshold for two distributions of overlapping spheres",
+            "authors": [
+              "RINTOUL M D"
+            ],
+            "container": "Physical Review E",
+            "year": 2000,
+            "volume": "62",
+            "issue": "1",
+            "page": "68-72"
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": false,
+          "status": 403
+        }
+      },
+      "semantic_audit": null,
+      "completeness": {
+        "score": 100,
+        "missing": [],
+        "suggestion": ""
+      },
+      "error_codes": []
+    }
+  ],
+  "bibliography_profile": {
+    "flags": [],
+    "stats": {
+      "year": {
+        "min": 1997,
+        "max": 2022,
+        "mode": 2012,
+        "mode_share": 0.25
+      },
+      "source_top": {
+        "name": "The Journal of Chemical Physics",
+        "share": 0.5
+      },
+      "identifier_mix": {
+        "bare": 0,
+        "n": 8,
+        "bare_share": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "version": "6.9.0",
+  "profile": "general",
+  "offline": false,
+  "bluf": {
+    "verdict": "全部 verified（8 条）——可进入投稿/正文流程",
+    "key_numbers": "CiteScore 100/100 (A), verified 8/8, invalid 0, 复核 0 条（其中撤稿 0 条）",
+    "blocker": "无",
+    "next_action": "可直接 --export bibtex 导出参考文献",
+    "cite_holmes_version": "6.9.0",
+    "score": 100,
+    "grade": "A",
+    "counts": {
+      "verified": 8,
+      "partial": 0,
+      "unreachable": 0,
+      "unverified": 0,
+      "invalid": 0
+    }
+  },
+  "bluf_yaml": "---\nverdict: 全部 verified（8 条）——可进入投稿/正文流程\nkey_numbers: CiteScore 100/100 (A), verified 8/8, invalid 0, 复核 0 条（其中撤稿 0 条）\nblocker: 无\nnext_action: 可直接 --export bibtex 导出参考文献\ncite_holmes_version: 6.9.0\n---",
+  "scorecard": {
+    "score": 100,
+    "grade": "A",
+    "total": 8,
+    "counts": {
+      "verified": 8,
+      "partial": 0,
+      "unreachable": 0,
+      "unverified": 0,
+      "invalid": 0
+    },
+    "weights": {
+      "verified": 10,
+      "partial": 4,
+      "unreachable": 0,
+      "unverified": -2,
+      "invalid": -8
+    }
+  },
+  "results": [
+    {
+      "index": 1,
+      "title": "Effect of dimensionality on the continuum percolation of overlapping hyperspheres and hypercubes. II. Simulation results and analyses",
+      "url": "https://doi.org/10.1063/1.4742750",
+      "doi": "10.1063/1.4742750",
+      "pmid": "",
+      "arxiv": "",
+      "source": "The Journal of Chemical Physics",
+      "year": "2012",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 403,
+      "note": "DOI 元数据核验一致（相似度 1.00）；HTTP 403（站点拒绝或页面不存在）；着陆页反爬（HTTP 403），但 DOI 注册元数据核验一致——存在性已确认",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Effect of dimensionality on the continuum percolation of overlapping hyperspheres and hypercubes. II. Simulation results and analyses",
+            "authors": [
+              "TORQUATO S",
+              "JIAO Y"
+            ],
+            "container": "The Journal of Chemical Physics",
+            "year": 2012,
+            "volume": "137",
+            "issue": "7",
+            "page": ""
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": false,
+          "status": 403
+        }
+      },
+      "semantic_audit": null,
+      "completeness": {
+        "score": 90,
+        "missing": [
+          "page"
+        ],
+        "suggestion": "注册库未登记：页码——可对照原文补全后再导出（导出策略仍为宁缺毋错）"
+      },
+      "error_codes": []
+    },
+    {
+      "index": 2,
+      "title": "Effect of dimensionality on the continuum percolation of overlapping hyperspheres and hypercubes. I. Theory",
+      "url": "https://doi.org/10.1063/1.3679861",
+      "doi": "10.1063/1.3679861",
+      "pmid": "",
+      "arxiv": "",
+      "source": "The Journal of Chemical Physics",
+      "year": "2012",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 403,
+      "note": "DOI 元数据核验一致（相似度 0.95）；HTTP 403（站点拒绝或页面不存在）；着陆页反爬（HTTP 403），但 DOI 注册元数据核验一致——存在性已确认",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Effect of dimensionality on the continuum percolation of overlapping hyperspheres and hypercubes",
+            "authors": [
+              "TORQUATO S"
+            ],
+            "container": "The Journal of Chemical Physics",
+            "year": 2012,
+            "volume": "136",
+            "issue": "5",
+            "page": ""
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": false,
+          "status": 403
+        }
+      },
+      "semantic_audit": null,
+      "completeness": {
+        "score": 90,
+        "missing": [
+          "page"
+        ],
+        "suggestion": "注册库未登记：页码——可对照原文补全后再导出（导出策略仍为宁缺毋错）"
+      },
+      "error_codes": []
+    },
+    {
+      "index": 3,
+      "title": "Erratum: ``Effect of dimensionality on the continuum percolation of overlapping hyperspheres and hypercubes. II. Simulation results and analyses'' [J. Chem. Phys. 137, 074106 (2012)]",
+      "url": "https://doi.org/10.1063/1.4898557",
+      "doi": "10.1063/1.4898557",
+      "pmid": "",
+      "arxiv": "",
+      "source": "The Journal of Chemical Physics",
+      "year": "2014",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 403,
+      "note": "DOI 元数据核验一致（相似度 0.98）；HTTP 403（站点拒绝或页面不存在）；着陆页反爬（HTTP 403），但 DOI 注册元数据核验一致——存在性已确认",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Erratum: “Effect of dimensionality on the continuum percolation of overlapping hyperspheres and hypercubes. II. Simulation results and analyses” [J. Chem. Phys. 137, 074106 (2012)]",
+            "authors": [
+              "TORQUATO S",
+              "JIAO Y"
+            ],
+            "container": "The Journal of Chemical Physics",
+            "year": 2014,
+            "volume": "141",
+            "issue": "15",
+            "page": ""
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": false,
+          "status": 403
+        }
+      },
+      "semantic_audit": null,
+      "completeness": {
+        "score": 90,
+        "missing": [
+          "page"
+        ],
+        "suggestion": "注册库未登记：页码——可对照原文补全后再导出（导出策略仍为宁缺毋错）"
+      },
+      "error_codes": []
+    },
+    {
+      "index": 4,
+      "title": "Precise determination of the critical percolation threshold for the three-dimensional Swiss cheese model using a growth algorithm",
+      "url": "https://doi.org/10.1063/1.1338506",
+      "doi": "10.1063/1.1338506",
+      "pmid": "",
+      "arxiv": "",
+      "source": "The Journal of Chemical Physics",
+      "year": "2001",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 403,
+      "note": "DOI 元数据核验一致（相似度 0.99）；HTTP 403（站点拒绝或页面不存在）；着陆页反爬（HTTP 403），但 DOI 注册元数据核验一致——存在性已确认",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Precise determination of the critical percolation threshold for the three-dimensional “Swiss cheese” model using a growth algorithm",
+            "authors": [
+              "LORENZ C D",
+              "ZIFF R M"
+            ],
+            "container": "The Journal of Chemical Physics",
+            "year": 2001,
+            "volume": "114",
+            "issue": "8",
+            "page": "3659-3661"
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": false,
+          "status": 403
+        }
+      },
+      "semantic_audit": null,
+      "completeness": {
+        "score": 100,
+        "missing": [],
+        "suggestion": ""
+      },
+      "error_codes": []
+    },
+    {
+      "index": 5,
+      "title": "Percolation of hyperspheres in dimensions 3 to 5: from discrete to continuous",
+      "url": "https://doi.org/10.1088/1742-5468/ac6519",
+      "doi": "10.1088/1742-5468/ac6519",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Journal of Statistical Mechanics: Theory and Experiment",
+      "year": "2022",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 403,
+      "note": "DOI 元数据核验一致（相似度 1.00）；HTTP 403（站点拒绝或页面不存在）；着陆页反爬（HTTP 403），但 DOI 注册元数据核验一致——存在性已确认",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Percolation of hyperspheres in dimensions 3 to 5: from discrete to continuous",
+            "authors": [
+              "BRZESKI P",
+              "KONDRAT G"
+            ],
+            "container": "Journal of Statistical Mechanics: Theory and Experiment",
+            "year": 2022,
+            "volume": "2022",
+            "issue": "5",
+            "page": "053202"
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": false,
+          "status": 403
+        }
+      },
+      "semantic_audit": null,
+      "completeness": {
+        "score": 100,
+        "missing": [],
+        "suggestion": ""
+      },
+      "error_codes": []
+    },
+    {
+      "index": 6,
+      "title": "Series expansion of the percolation threshold on hypercubic lattices",
+      "url": "https://doi.org/10.1088/1751-8121/aae65c",
+      "doi": "10.1088/1751-8121/aae65c",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Journal of Physics A: Mathematical and Theoretical",
+      "year": "2018",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 403,
+      "note": "DOI 元数据核验一致（相似度 1.00）；HTTP 403（站点拒绝或页面不存在）；着陆页反爬（HTTP 403），但 DOI 注册元数据核验一致——存在性已确认",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Series expansion of the percolation threshold on hypercubic lattices",
+            "authors": [
+              "MERTENS S",
+              "MOORE C"
+            ],
+            "container": "Journal of Physics A: Mathematical and Theoretical",
+            "year": 2018,
+            "volume": "51",
+            "issue": "47",
+            "page": "475001"
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": false,
+          "status": 403
+        }
+      },
+      "semantic_audit": null,
+      "completeness": {
+        "score": 100,
+        "missing": [],
+        "suggestion": ""
+      },
+      "error_codes": []
+    },
+    {
+      "index": 7,
+      "title": "Precise determination of the critical threshold and exponents in a three-dimensional continuum percolation model",
+      "url": "https://doi.org/10.1088/0305-4470/30/16/005",
+      "doi": "10.1088/0305-4470/30/16/005",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Journal of Physics A: Mathematical and General",
+      "year": "1997",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 403,
+      "note": "DOI 元数据核验一致（相似度 1.00）；HTTP 403（站点拒绝或页面不存在）；着陆页反爬（HTTP 403），但 DOI 注册元数据核验一致——存在性已确认",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Precise determination of the critical threshold and exponents in a three-dimensional continuum percolation model",
+            "authors": [
+              "RINTOUL M D",
+              "TORQUATO S"
+            ],
+            "container": "Journal of Physics A: Mathematical and General",
+            "year": 1997,
+            "volume": "30",
+            "issue": "16",
+            "page": "L585-L592"
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": false,
+          "status": 403
+        }
+      },
+      "semantic_audit": null,
+      "completeness": {
+        "score": 100,
+        "missing": [],
+        "suggestion": ""
+      },
+      "error_codes": []
+    },
+    {
+      "index": 8,
+      "title": "Precise determination of the void percolation threshold for two distributions of overlapping spheres",
+      "url": "https://doi.org/10.1103/PhysRevE.62.68",
+      "doi": "10.1103/PhysRevE.62.68",
+      "pmid": "",
+      "arxiv": "",
+      "source": "Physical Review E",
+      "year": "2000",
+      "tier": "official",
+      "semantic": "",
+      "verdict": "verified",
+      "http_status": 200,
+      "note": "DOI 元数据核验一致（相似度 1.00）；HEAD 200；学界评价：被引 ≥30 次（语境覆盖率 33%）；后续文献如是以引用：《Self-Consistent Current Response Theory of Unjamming and Vibrational Modes in Lo》",
+      "needs_human_check": false,
+      "checks": {
+        "doi_metadata": {
+          "matched": true,
+          "adjust": "",
+          "csl": {
+            "title": "Precise determination of the void percolation threshold for two distributions of overlapping spheres",
+            "authors": [
+              "RINTOUL M D"
+            ],
+            "container": "Physical Review E",
+            "year": 2000,
+            "volume": "62",
+            "issue": "1",
+            "page": "68-72"
+          }
+        },
+        "retraction": {
+          "retracted": false,
+          "nature": "",
+          "notice_doi": "",
+          "when": "",
+          "source": "",
+          "check_failed": false
+        },
+        "url": {
+          "reachable": true,
+          "status": 200
+        },
+        "citation_contexts": {
+          "ran": true,
+          "cited_by": 30
+        }
+      },
+      "semantic_audit": null,
+      "citation_contexts": {
+        "cited_by": 30,
+        "samples": [
+          {
+            "context": "838 in agreement with previous studies of overlapping spheres [85, 86].",
+            "intents": [],
+            "influential": false,
+            "citing_title": "Self-Consistent Current Response Theory of Unjamming and Vibrational Modes in Lo"
+          },
+          {
+            "context": "(61) t is noteworthy that the particle phase percolates for 0.29 ≤ 𝜙2 ≤ 1 Rintoul and Torquato, 1997 ), while the pore phase percolates for\n≤ 𝜙2 ≤ 0.97 ( Elam et al., 1984; Rintoul, 2000 ).",
+            "intents": [
+              "background"
+            ],
+            "influential": true,
+            "citing_title": "Predicting transport characteristics of hyperuniform porous media via rigorous m"
+          },
+          {
+            "context": "Within continuum percolation theory, percolation threshold of a randomly distributed pack of spheres is 0.03 (van der Marck, 1996; Rintoul, 2000).",
+            "intents": [],
+            "influential": true,
+            "citing_title": "Applications of critical path analysis to uniform grain packings with narrow con"
+          }
+        ],
+        "coverage": 0.33
+      },
+      "completeness": {
+        "score": 100,
+        "missing": [],
+        "suggestion": ""
+      },
+      "error_codes": []
+    }
+  ],
+  "bibliography_profile": {
+    "flags": [],
+    "stats": {
+      "year": {
+        "min": 1997,
+        "max": 2022,
+        "mode": 2012,
+        "mode_share": 0.25
+      },
+      "source_top": {
+        "name": "The Journal of Chemical Physics",
+        "share": 0.5
+      },
+      "identifier_mix": {
+        "bare": 0,
+        "n": 8,
+        "bare_share": 0.0
+      }
+    }
+  }
+}
